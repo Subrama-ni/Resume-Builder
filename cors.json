@@ -1,0 +1,8 @@
+[
+  {
+    "origin": ["http://localhost:5173", "https://resume-bulider-fd004.web.app", "https://resume-bulider-fd004.firebaseapp.com"],
+    "method": ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
+    "responseHeader": ["Content-Type", "x-goog-meta-foo"],
+    "maxAgeSeconds": 3600
+  }
+]

@@ -1,0 +1,202 @@
+:root {
+  --bg: linear-gradient(180deg, #061024 0%, #091233 100%);
+  --panel: rgba(255, 255, 255, 0.03);
+  --muted: #b8c1d8;
+  --accent1: #6a11cb;
+  --accent2: #2575fc;
+}
+
+/* --- Page Background --- */
+.resume-container {
+  min-height: calc(100vh - 72px);
+  padding: 48px;
+  background: var(--bg);
+  color: #e9f0ff;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- Main Grid --- */
+.resume-container .grid {
+  display: grid;
+  grid-template-columns: 440px 1fr;
+  gap: 28px;
+  align-items: start;
+  flex: 1;
+  height: 100%;
+}
+
+/* --- Form Panel --- */
+.form-section {
+  background: var(--panel);
+  padding: 24px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  box-shadow: 0 12px 40px rgba(2, 6, 23, 0.5);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow-y: auto;
+  transition: all 0.3s ease;
+}
+
+.form-section input,
+.form-section textarea {
+  width: 100%;
+  padding: 12px 14px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  background: rgba(255, 255, 255, 0.02);
+  color: #e9f0ff;
+  font-size: 0.95rem;
+  resize: vertical;
+}
+
+.form-section input::placeholder,
+.form-section textarea::placeholder {
+  color: var(--muted);
+}
+
+/* --- Action Buttons --- */
+.form-section .btn-row {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+.btn {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.btn.primary {
+  background: linear-gradient(90deg, var(--accent1), var(--accent2));
+  color: #fff;
+  box-shadow: 0 8px 28px rgba(37, 117, 252, 0.12);
+}
+.btn.primary:hover {
+  transform: scale(1.05);
+}
+.btn.ghost {
+  background: transparent;
+  color: var(--muted);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+}
+.btn.ghost:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* --- Preview Panel --- */
+.preview-panel {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.01), rgba(255, 255, 255, 0));
+  border-radius: 14px;
+  padding: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  box-shadow: 0 12px 40px rgba(2, 6, 23, 0.45);
+  min-height: 520px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow-y: auto;
+  transition: all 0.3s ease;
+}
+
+.preview-panel .preview-card {
+  background: linear-gradient(180deg, #07102a, #08142f);
+  border-radius: 12px;
+  padding: 22px;
+  color: #f5f9ff;
+  box-shadow: 0 10px 36px rgba(9, 20, 48, 0.6);
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+.preview-card h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #fff;
+}
+.preview-card .meta {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.preview-card .section {
+  margin-top: 16px;
+}
+.preview-card .section h3 {
+  margin: 0 0 8px;
+  font-size: 1rem;
+  color: #dfe9ff;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.preview-card .section p {
+  color: #d0d9ee;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* --- Tags --- */
+.tag {
+  display: inline-block;
+  padding: 6px 10px;
+  margin: 4px 6px 4px 0;
+  border-radius: 16px;
+  background: linear-gradient(90deg, var(--accent1), var(--accent2));
+  color: #fff;
+  font-size: 0.85rem;
+}
+
+/* --- Preview Actions --- */
+.preview-actions {
+  margin-top: 12px;
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+}
+.preview-actions .btn {
+  padding: 10px 14px;
+}
+
+/* --- Scrollbar Styling --- */
+.form-section::-webkit-scrollbar,
+.preview-panel::-webkit-scrollbar {
+  width: 8px;
+}
+.form-section::-webkit-scrollbar-thumb,
+.preview-panel::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 4px;
+}
+
+/* --- Responsive --- */
+@media (max-width: 1100px) {
+  .resume-container .grid {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+  .preview-panel {
+    min-height: 420px;
+  }
+}
+
+@media (max-width: 600px) {
+  .resume-container {
+    padding: 18px;
+  }
+  .form-section {
+    padding: 16px;
+  }
+  .preview-card h1 {
+    font-size: 1.3rem;
+  }
+}

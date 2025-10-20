@@ -1,0 +1,51 @@
+.resume-container {
+  margin-top: 60px;
+  text-align: center;
+  color: #fff;
+}
+
+.resume-card {
+  background: #111;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 0 20px #00e67633;
+  max-width: 600px;
+  margin: 20px auto;
+  text-align: left;
+  font-family: "Poppins", sans-serif;
+}
+
+.resume-card h1 {
+  font-size: 2rem;
+  color: #00e676;
+  margin-bottom: 10px;
+}
+
+.resume-card h2 {
+  border-bottom: 1px solid #00e67644;
+  padding-bottom: 4px;
+  margin-bottom: 8px;
+  font-size: 1.2rem;
+}
+
+.summary {
+  color: #ddd;
+  font-style: italic;
+  margin-bottom: 20px;
+}
+
+.download-btn {
+  margin-top: 20px;
+  background: #00e676;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-size: 1rem;
+  color: #000;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.download-btn:hover {
+  background: #00bfa5;
+}

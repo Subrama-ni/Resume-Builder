@@ -1,0 +1,181 @@
+/* --- ATS Checker Container --- */
+.ats-checker {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.12);
+  padding: 40px 30px;
+  margin: 40px auto;
+  max-width: 980px;
+  width: 95%;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+}
+
+/* --- Heading & Description --- */
+.ats-checker h2 {
+  color: #1a237e;
+  font-weight: 700;
+  margin-bottom: 12px;
+  font-size: 2rem;
+}
+
+.ats-checker p {
+  color: #555;
+  margin-bottom: 25px;
+  font-size: 1rem;
+}
+
+/* --- File Input & Job Description --- */
+.ats-checker input[type="file"] {
+  margin-bottom: 20px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  width: 100%;
+  cursor: pointer;
+}
+
+.job-description {
+  width: 100%;
+  height: 130px;
+  border-radius: 10px;
+  padding: 12px;
+  border: 1px solid #ccc;
+  resize: none;
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+}
+
+/* --- Action Buttons --- */
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.actions button {
+  background: linear-gradient(90deg, #0056b3, #007bff);
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.actions button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(90deg, #007bff, #0056b3);
+}
+
+/* --- ATS Results Panel --- */
+.ats-results {
+  margin-top: 30px;
+  text-align: left;
+  background: #f9fafc;
+  border-radius: 16px;
+  padding: 30px;
+  max-height: 70vh;
+  overflow-y: auto;
+  transition: all 0.3s ease;
+}
+
+.ats-results h3 {
+  color: #2b6cb0;
+  margin-top: 20px;
+}
+
+.ats-results p {
+  font-size: 0.95rem;
+  color: #333;
+  line-height: 1.5;
+}
+
+.ats-results ul {
+  list-style-type: square;
+  margin-left: 20px;
+  color: #333;
+}
+
+/* --- Circular Score Meter --- */
+.score-meter {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.circular-chart {
+  width: 160px;
+  height: 160px;
+  transform: rotate(-90deg);
+}
+
+.circle-bg {
+  fill: none;
+  stroke: #eee;
+  stroke-width: 10;
+}
+
+.circle-progress {
+  fill: none;
+  stroke-width: 10;
+  stroke-linecap: round;
+  stroke: url(#gradient);
+  transition: stroke-dasharray 0.8s ease, stroke 0.8s ease;
+}
+
+.percentage {
+  fill: #1a237e;
+  font-size: 1.4rem;
+  font-weight: bold;
+  text-anchor: middle;
+  dominant-baseline: central;
+  transform: rotate(90deg);
+}
+
+/* --- Gradient for Circle --- */
+svg defs linearGradient {
+  id: gradient;
+  x1: 0%;
+  y1: 0%;
+  x2: 100%;
+  y2: 0%;
+}
+
+/* --- Responsive --- */
+@media (max-width: 1100px) {
+  .ats-checker {
+    width: 95%;
+    padding: 30px 20px;
+  }
+
+  .actions button {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .ats-checker {
+    padding: 20px 15px;
+    margin: 20px auto;
+  }
+
+  .job-description {
+    height: 100px;
+  }
+
+  .circular-chart {
+    width: 140px;
+    height: 140px;
+  }
+
+  .percentage {
+    font-size: 1.2rem;
+  }
+}

@@ -1,0 +1,20 @@
+/* ResumeForm.css additions */
+.gen-buttons {
+  display: flex;
+  gap: 8px;
+  margin: 8px 0 12px;
+}
+
+.gen-buttons button {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  background: #1f6feb;
+  color: white;
+  cursor: pointer;
+}
+
+.gen-buttons button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
